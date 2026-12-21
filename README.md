@@ -5,7 +5,7 @@
 <h1 align="center">Merhaba, ben TA4PS 👋</h1>
 
 <p align="center">
-  Teknoloji, yazılım ve topluluk odaklı projeler geliştiren açık kaynak meraklısı.
+  Yazılım, otomasyon ve açık kaynak projeler geliştiriyorum.
 </p>
 
 ## 🚀 Hakkımda
@@ -30,17 +30,13 @@ Projelerimi geliştirmek için geri bildirimlere ve katkılara açığım. Bir �
 - Pull request gönderin.
 - Dokümantasyonu geliştirmek için değişiklik önerin.
 
-## 📊 GitHub İstatistikleri
+## 📊 GitHub Özeti
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TA4PS&show_icons=true&theme=tokyonight&hide_border=true" alt="TA4PS GitHub istatistikleri">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TA4PS&layout=compact&theme=tokyonight&hide_border=true" alt="TA4PS en çok kullanılan diller">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TA4PS&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="TA4PS GitHub istatistikleri">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TA4PS&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8" alt="TA4PS en çok kullanılan diller">
 </p>
 
 ## 🤝 Bağlantı
 
 Görüşlerinizi, projelerinizle ilgili önerilerinizi veya iş birliği fikirlerinizi GitHub üzerinden paylaşabilirsiniz.
-
-<p align="center">
-  <img src="assets/logo.png" width="160" alt="TA4PS logo">
-</p>
